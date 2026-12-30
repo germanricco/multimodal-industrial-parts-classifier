@@ -1,0 +1,11 @@
+# Normalize line endings to LF in the repository and the working tree, on any OS.
+* text=auto eol=lf
+
+# Binary files: never convert line endings.
+*.gif binary
+*.jpeg binary
+*.jpg binary
+*.png binary
+*.wav binary
+*.pkl binary
+*.pyc binary
